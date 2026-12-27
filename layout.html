@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'">
+<title>ByteFlow</title>
+<link rel="icon" href="data:image/svg+xml;base64,%%icon%%">
+<style>
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,%%regular%%)}
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,%%bold%%);font-weight:600 900}
+%%css%%
+.hero:before{background-image:url(data:image/webp;base64,%%art%%)}
+</style></head>
+<body>
+<aside><div class="brand">%%mark%%<span>ByteFlow</span></div><nav></nav><div class="fill"></div><div id="prefs"></div><footer></footer></aside>
+<main><div id="app"></div></main>
+<dialog></dialog><div role="status" id="toast" hidden></div>
+<script>
+'use strict';
+const key='local',demo=%%demo%%;
+%%mock%%
+%%js%%
+</script></body></html>
